@@ -1,4 +1,4 @@
-# Hi, I'm Renusri Gowrabathina
+# Hi there, I'm Renusri Gowrabathina 👋
 
 <p align="center">
   <a href="https://git.io/typing-svg">
